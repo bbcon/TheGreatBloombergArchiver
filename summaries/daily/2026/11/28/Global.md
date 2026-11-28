@@ -1,0 +1,9 @@
+• China's trade surplus exceeding $1 trillion in 2026 represents the dominant structural force in global goods markets, with deflationary and disruptive implications across multiple regions simultaneously.
+• Gavekal's Gave identifies Chinese imports as "the one major global deflationary force left," with the AI spending surge having reversed technology's historic role as a cost-reducer — raising electricity prices, memory costs, and capital expenditure across the global economy.
+• El Niño is delivering one of its most powerful weather cycles on record, providing meaningful near-term snow relief to US ski resorts while simultaneously pressuring South African fruit producers and contributing to flooding in other regions.
+
+**Trade and Deflation**
+The defining global macro tension of late 2026 is the intersection of China's structural export surplus with the inflation and fiscal constraints facing advanced economies. The calculus is not symmetric: Chinese imports provide broad-based price relief to consumers while concentrating job displacement in specific industrial sectors. This asymmetry — widely distributed benefits versus concentrated costs — has historically favored political tolerance of import competition, but the scale of China's surplus and the visibility of industrial job losses in politically salient regions may shift that calculus, particularly as 2027 European elections approach.
+
+**Climate and Energy**
+The El Niño cycle's intensification is producing divergent regional outcomes characteristic of the phenomenon: relief for Western US ski infrastructure after a damaging prior season, stress for Southern African agricultural exporters, and severe storm activity along the US East Coast. The pattern illustrates the increasing variance of climate-linked economic impacts rather than a uniform directional shift, complicating adaptation planning for industries and governments operating across multiple geographies.

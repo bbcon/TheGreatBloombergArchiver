@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saturday, November 28, 2026 — The Macro Brief</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background: #f0f2f5;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+a { color: inherit; text-decoration: none; }
+
+/* ── Nav ── */
+.nav {
+  background: #040505;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  height: 56px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  gap: 8px;
+}
+.nav-logo {
+  font-size: 17px; font-weight: bold; color: #fff;
+  font-family: Georgia, serif;
+  background: #1a1a2e;
+  width: 32px; height: 32px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ── Region filter (left of nav, after logo) ── */
+.rgn-filter { display: flex; gap: 3px; margin-right: auto; }
+.rgn-btn {
+  font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: #666; padding: 5px 10px; border-radius: 4px;
+  background: none; border: 1px solid transparent; cursor: pointer;
+  transition: all 0.15s; font-family: inherit; white-space: nowrap;
+}
+.rgn-btn:hover { color: #bbb; border-color: #333; }
+.rgn-btn.active { color: #5597cb; border-color: #5597cb; }
+
+/* ── Page nav links (right of nav) ── */
+.nav-links { display: flex; gap: 4px; flex-shrink: 0; }
+.nav-link {
+  font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: #888; padding: 8px 14px; border-radius: 4px;
+  transition: color 0.15s;
+}
+.nav-link:hover { color: #ccc; }
+.nav-link.active { color: #5597cb; }
+
+/* ── Page shell ── */
+.page { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+
+/* ── Region section ── */
+.region { border-left: 3px solid; padding-left: 20px; margin-bottom: 32px; }
+.region:last-child { margin-bottom: 0; }
+.region-name {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 2px; margin-bottom: 12px;
+}
+
+/* ── Per-region bullet list ── */
+.region-bullets {
+  list-style: none;
+  margin: 0 0 16px 0;
+  padding: 10px 14px;
+  background: rgba(0,0,0,0.03);
+  border-radius: 3px;
+}
+.region-bullets li {
+  font-size: 13px; line-height: 1.65; color: #333;
+  padding: 3px 0 3px 18px;
+  position: relative;
+}
+.region-bullets li::before {
+  content: '•';
+  position: absolute; left: 0;
+  color: var(--bullet-color, #5597cb);
+  font-weight: bold;
+}
+
+.para-title {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 1.2px; margin-bottom: 4px; margin-top: 14px;
+}
+.para-title:first-of-type { margin-top: 0; }
+.para-body {
+  font-size: 15px; line-height: 1.8; color: #333; margin-bottom: 14px;
+}
+.para-body:last-child { margin-bottom: 0; }
+
+/* ── Accordion ── */
+.accordion { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.accordion-item {
+  background: #fff; border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  overflow: hidden; transition: box-shadow 0.2s;
+}
+.accordion-item:has(.accordion-trigger.open) {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+.accordion-trigger {
+  width: 100%; background: none; border: none; cursor: pointer;
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px 20px; text-align: left; transition: background 0.15s;
+}
+.accordion-trigger:hover { background: #fafbfc; }
+.accordion-trigger.open { background: #f5f8fd; }
+.accordion-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #5597cb; flex-shrink: 0;
+}
+.accordion-date { font-size: 14px; font-weight: 500; color: #1a1a1a; flex: 1; }
+.accordion-meta { font-size: 11px; color: #bbb; }
+.accordion-chevron {
+  font-size: 18px; color: #ccc; flex-shrink: 0;
+  transition: transform 0.2s ease, color 0.2s; line-height: 1;
+}
+.accordion-trigger.open .accordion-chevron { transform: rotate(90deg); color: #5597cb; }
+.accordion-body { display: none; border-top: 1px solid #f0f0f0; }
+.accordion-body.open { display: block; }
+.accordion-content { padding: 28px 40px 32px; }
+.accordion-content .region { margin-bottom: 24px; }
+.accordion-content .para-body { font-size: 14px; }
+.accordion-content .region-bullets li { font-size: 12px; }
+
+/* ── Archive page header ── */
+.page-title {
+  font-size: 26px; font-weight: 300; color: #111;
+  letter-spacing: -0.5px; margin-bottom: 6px;
+}
+.page-subtitle { font-size: 13px; color: #999; margin-bottom: 28px; }
+.empty-state {
+  color: #999; font-size: 14px; background: #fff; border-radius: 4px;
+  padding: 48px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+/* ── Landing page ── */
+.landing-hero {
+  background: #040505; padding: 36px 48px 32px;
+  border-radius: 4px 4px 0 0;
+}
+.landing-hero-label {
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+  color: #5597cb; font-weight: 600; margin-bottom: 8px;
+}
+.landing-hero-date { font-size: 24px; font-weight: 300; color: #fff; line-height: 1.2; }
+.landing-hero-regions { font-size: 11px; color: #555; margin-top: 6px; }
+.accent { height: 3px; background: linear-gradient(90deg, #5597cb 0%, #aac3e3 100%); }
+.landing-card {
+  background: #fff; border-radius: 0 0 4px 4px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1); margin-bottom: 32px; overflow: hidden;
+}
+.landing-card-body { padding: 32px 48px; }
+.archive-nav { display: flex; gap: 12px; flex-wrap: wrap; }
+.archive-nav-card {
+  flex: 1; min-width: 160px; background: #fff; border-radius: 4px;
+  padding: 20px 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: box-shadow 0.15s, transform 0.15s;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.archive-nav-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); transform: translateY(-1px); }
+.archive-nav-label {
+  font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+  color: #5597cb; font-weight: 600;
+}
+.archive-nav-title { font-size: 15px; font-weight: 500; color: #1a1a1a; }
+.archive-nav-count { font-size: 12px; color: #aaa; }
+
+/* ── Permalink brief pages ── */
+.card {
+  background: #fff; border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08); margin-bottom: 32px; overflow: hidden;
+}
+.brief-hdr { background: #040505; padding: 32px 48px 28px; border-radius: 4px 4px 0 0; }
+.brief-hdr-inner { display: flex; align-items: flex-start; gap: 16px; }
+.brief-logo {
+  font-size: 17px; font-weight: bold; color: #fff;
+  font-family: Georgia, serif; background: #1a1a2e;
+  width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.brief-hdr-text { flex: 1; }
+.brief-label {
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+  color: #5597cb; font-weight: 500; margin-bottom: 4px;
+}
+.brief-date { font-size: 22px; font-weight: 300; color: #fff; line-height: 1.2; }
+.card-body { padding: 36px 48px; }
+
+/* ── Back link ── */
+.back {
+  font-size: 11px; letter-spacing: 1px; text-transform: uppercase;
+  color: #888; display: inline-flex; align-items: center; gap: 6px;
+  margin-bottom: 24px; padding: 8px 0;
+}
+.back:hover { color: #5597cb; }
+
+@media (max-width: 700px) {
+  .nav { padding: 0 12px; }
+  .rgn-btn { padding: 4px 7px; letter-spacing: 0.8px; }
+  .nav-link { padding: 8px 8px; letter-spacing: 0.8px; }
+  .page { padding: 24px 16px 60px; }
+  .landing-hero { padding: 24px 20px; }
+  .landing-card-body, .card-body { padding: 24px 20px; }
+  .accordion-content { padding: 20px; }
+  .brief-hdr { padding: 24px 20px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">M</a>
+  <div class="rgn-filter"><button class="rgn-btn active" data-filter="all" onclick="setRegion(this,'all')">All</button><button class="rgn-btn" data-filter="US" onclick="setRegion(this,'US')">US</button><button class="rgn-btn" data-filter="Asia" onclick="setRegion(this,'Asia')">Asia</button><button class="rgn-btn" data-filter="Europe" onclick="setRegion(this,'Europe')">Europe</button><button class="rgn-btn" data-filter="Global" onclick="setRegion(this,'Global')">Global</button></div>
+  <div class="nav-links"><a href="../index.html" class="nav-link">Latest</a><a href="#" class="nav-link active">Daily</a><a href="../weekly.html" class="nav-link">Weekly</a><a href="../monthly.html" class="nav-link">Monthly</a></div>
+</nav>
+<div class="page">
+<a class="back" href="../daily.html">‹ Daily archive</a>
+<div class="card">
+  <div class="brief-hdr">
+    <div class="brief-hdr-inner">
+      <div class="brief-logo">M</div>
+      <div class="brief-hdr-text">
+        <p class="brief-label">Daily Brief</p>
+        <p class="brief-date">Saturday, November 28, 2026</p>
+      </div>
+    </div>
+  </div>
+  <div class="accent"></div>
+  <div class="card-body">
+    <div class="region" style="border-color:#5597cb;" data-region="US">
+  <p class="region-name" style="color:#5597cb;">US</p>
+  <ul class="region-bullets" style="--bullet-color:#5597cb;"><li>No major scheduled macro data releases today (Thanksgiving observed Friday holiday); markets closed for the extended holiday weekend.</li><li>US permitting reform legislation (BAAJA) passed the Senate after Trump endorsement but faces an uncertain path in the House, with notable Democratic defections emerging this week.</li><li>Storm-related power outages affecting over 400,000 homes along the East Coast following Thanksgiving Day severe weather.</li></ul>
+<p class="para-title" style="color:#5597cb;">Fiscal and Legislative Outlook</p>
+<p class="para-body">The Bipartisan American Affordability and Jobs Act cleared the Senate following President Trump's early-November endorsement, representing a potentially significant reshaping of infrastructure permitting rules covering data centers, clean energy projects, and fossil fuel pipelines. However, the bill's House prospects are genuinely uncertain: at least three vocal clean-energy Democrats have broken with the legislation, and more than 100 climate scientists published an open letter this week urging opposition. The fracture is substantive — supporters argue permitting reform is essential for clean energy deployment, while opponents contend the bill materially weakens environmental standards and provides cover for new fossil fuel infrastructure. With only weeks remaining in the congressional session, timing is tight.</p>
+<p class="para-title" style="color:#5597cb;">Markets</p>
+<p class="para-body">US equity and credit markets were closed Friday in observance of the Thanksgiving holiday. The abbreviated trading week offers limited new price discovery. Attention will turn to next week's macro calendar, including labor market data, as markets seek to calibrate the Federal Reserve's rate path heading into year-end. No Fed speakers were scheduled during the holiday period. ---</p>
+</div>
+<div class="region" style="border-color:#e07b39;" data-region="Asia">
+  <p class="region-name" style="color:#e07b39;">Asia</p>
+  <ul class="region-bullets" style="--bullet-color:#e07b39;"><li>China's 2026 exports through October reached a record $3.78 trillion, with the annual trade surplus already exceeding $1 trillion — a figure that is reshaping global trade flows and policy responses across Western markets.</li><li>The AI technology cycle is providing Chinese manufacturers a new competitive tailwind, driving export gains specifically to the US, South Korea, and Taiwan.</li><li>Canada's Prime Minister Carney met President Xi at APEC earlier this month, deepening a strategic partnership that opens Canada's market to capped Chinese EV imports in exchange for tariff relief on select Canadian exports.</li></ul>
+<p class="para-title" style="color:#e07b39;">Trade Dynamics</p>
+<p class="para-body">China's export machine continues to confound expectations of deceleration. The record $3.78 trillion export figure through October, alongside a surplus already surpassing $1 trillion for the year, reflects the convergence of persistent domestic demand weakness — pushing producers toward foreign markets — and a structural competitiveness advantage amplified by AI-related manufacturing gains. Goldman Sachs chief China economist Hui Shan cautions against linear extrapolation, noting that Chinese firms are actively investing in production capacity within Europe rather than purely exporting into it, and that quota agreements with the EU introduce some constraint. Nevertheless, Hui is explicit that China's surplus is unlikely to shrink in the near term absent a global recession or broad tariff escalation — neither of which appears imminent.</p>
+<p class="para-title" style="color:#e07b39;">Policy Implications</p>
+<p class="para-body">The surplus trajectory forces a genuine policy dilemma for trading partners. Gavekal's Louis-Vincent Gave characterizes it as a "Sophie's choice": accepting Chinese imports suppresses inflation and lowers interest rates, but erodes domestic industrial capacity; resisting them protects jobs but embeds structurally higher inflation at a moment when fiscal space in advanced economies is constrained. ---</p>
+</div>
+<div class="region" style="border-color:#4a9e6b;" data-region="Europe">
+  <p class="region-name" style="color:#4a9e6b;">Europe</p>
+  <ul class="region-bullets" style="--bullet-color:#4a9e6b;"><li>The EU now accounts for nearly one-third of China's overall trade surplus, underscoring the acute competitive pressure on European manufacturers.</li><li>Germany's automobile and chemical sectors are experiencing particular strain under Chinese competition, adding to an already challenging cyclical backdrop for Europe's largest economy.</li><li>A quota agreement between China and the EU on goods trade provides partial guardrails but does not resolve the structural imbalance.</li></ul>
+<p class="para-title" style="color:#4a9e6b;">Industrial Pressure</p>
+<p class="para-body">Europe faces a concentrated version of the broader Western dilemma over Chinese imports. Germany — whose automobile and chemical industries sit at the heart of the eurozone's manufacturing base — is experiencing sector-level stalling that reflects both cyclical weakness and intensifying structural competition from Chinese producers whose cost advantages have been reinforced by AI-driven manufacturing efficiency gains. The EU-China quota framework offers a managed framework rather than a solution; Chinese firms are simultaneously investing in European production facilities, meaning the competitive dynamic will persist even as the form of that competition evolves.</p>
+<p class="para-title" style="color:#4a9e6b;">Policy Dilemma</p>
+<p class="para-body">The inflation calculus complicates any straightforward protectionist response from European governments. As Gavekal's Gave notes, restricting Chinese imports would embed higher inflation at precisely the moment European central banks have worked to bring price pressures under control. With European sovereign debt levels elevated and fiscal space constrained, governments face difficult trade-offs between defending industrial employment — concentrated in specific regions and sectors — and maintaining broader living standards. This tension is likely to sharpen heading into 2027 French and Italian election cycles. ---</p>
+</div>
+<div class="region" style="border-color:#c0392b;" data-region="LatAm">
+  <p class="region-name" style="color:#c0392b;">LatAm</p>
+  <ul class="region-bullets" style="--bullet-color:#c0392b;"><li>Brazil's currency slide is spurring domestic inflation and forcing fiscal tightening, representing the most consequential near-term macro development in the region.</li><li>Argentina's economic trajectory remains fragile: a Milei ally warned this week that the president risks electoral defeat unless the economy rebounds meaningfully.</li></ul>
+<p class="para-title" style="color:#c0392b;">Brazil: Currency and Inflation Dynamics</p>
+<p class="para-body">Brazil's real has come under sustained depreciation pressure, and the pass-through to domestic prices is becoming increasingly visible. The combination of currency weakness and rising inflation is narrowing the Banco do Brasil's policy options: fiscal tightening is being pursued in response, but the sequencing of consolidation amid slowing growth creates its own risks. The real's slide reflects a confluence of factors including global risk appetite, commodity price dynamics, and domestic fiscal credibility concerns — a combination that has historically proven difficult to stabilize without a credible and durable fiscal anchor.</p>
+<p class="para-title" style="color:#c0392b;">Argentina: Political Economy</p>
+<p class="para-body">President Milei's reform program faces a critical test. The warning from within his own coalition that electoral viability depends on a tangible economic recovery signals the limits of adjustment fatigue among Argentine voters. While disinflation progress has been a core narrative underpinning Milei's economic credentials, real income recovery and broader economic normalization remain incomplete. Whether the economy can generate sufficient visible improvement ahead of the next electoral cycle remains genuinely uncertain. ---</p>
+</div>
+<div class="region" style="border-color:#8b5cf6;" data-region="Global">
+  <p class="region-name" style="color:#8b5cf6;">Global</p>
+  <ul class="region-bullets" style="--bullet-color:#8b5cf6;"><li>China's trade surplus exceeding $1 trillion in 2026 represents the dominant structural force in global goods markets, with deflationary and disruptive implications across multiple regions simultaneously.</li><li>Gavekal's Gave identifies Chinese imports as "the one major global deflationary force left," with the AI spending surge having reversed technology's historic role as a cost-reducer — raising electricity prices, memory costs, and capital expenditure across the global economy.</li><li>El Niño is delivering one of its most powerful weather cycles on record, providing meaningful near-term snow relief to US ski resorts while simultaneously pressuring South African fruit producers and contributing to flooding in other regions.</li></ul>
+<p class="para-title" style="color:#8b5cf6;">Trade and Deflation</p>
+<p class="para-body">The defining global macro tension of late 2026 is the intersection of China's structural export surplus with the inflation and fiscal constraints facing advanced economies. The calculus is not symmetric: Chinese imports provide broad-based price relief to consumers while concentrating job displacement in specific industrial sectors. This asymmetry — widely distributed benefits versus concentrated costs — has historically favored political tolerance of import competition, but the scale of China's surplus and the visibility of industrial job losses in politically salient regions may shift that calculus, particularly as 2027 European elections approach.</p>
+<p class="para-title" style="color:#8b5cf6;">Climate and Energy</p>
+<p class="para-body">The El Niño cycle's intensification is producing divergent regional outcomes characteristic of the phenomenon: relief for Western US ski infrastructure after a damaging prior season, stress for Southern African agricultural exporters, and severe storm activity along the US East Coast. The pattern illustrates the increasing variance of climate-linked economic impacts rather than a uniform directional shift, complicating adaptation planning for industries and governments operating across multiple geographies.</p>
+</div>
+  </div>
+</div>
+</div>
+<script>
+function toggleAccordion(btn) {
+  var body = btn.nextElementSibling;
+  var isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  btn.classList.toggle('open', !isOpen);
+}
+
+function setRegion(btn, region) {
+  document.querySelectorAll('.rgn-btn').forEach(function(b) { b.classList.remove('active'); });
+  btn.classList.add('active');
+  document.querySelectorAll('[data-region]').forEach(function(el) {
+    el.style.display = (region === 'all' || el.dataset.region === region) ? '' : 'none';
+  });
+  try {
+    history.replaceState(null, '', region === 'all' ? location.pathname : '#' + region);
+  } catch(e) {}
+}
+
+(function() {
+  var h = location.hash.replace('#', '');
+  if (['US', 'Asia', 'Europe', 'Global'].indexOf(h) !== -1) {
+    var btn = document.querySelector('[data-filter="' + h + '"]');
+    if (btn) setRegion(btn, h);
+  }
+})();
+</script>
+</body>
+</html>
