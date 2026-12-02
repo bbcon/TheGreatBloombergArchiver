@@ -1,0 +1,280 @@
+Subject: Another Anthropic warning
+Date: Tue, 01 Dec 2026 09:00:32 +0000
+
+Anthropic’s Discovery of Cryptography Flaws Shows AI’s Growing Power and Risk
+Bloomberg Evening Briefing Asia ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌
+Read in browser 
+<https://www.bloomberg.com/news/newsletters/2026-12-01/anthropic-s-discovery-of-cryptography-flaws-shows-ai-s-growing-power-and-risk?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ 
+<https://www.bloomberg.com/asia?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+
+ 
+<https://sli.bloomberg.com/click?s=1149114&li=21308870&m=11b724c487f61753eb1a7a4a5f3ef261&p=12012026090031&lctg=6689f0ec-2ca1-4687-9972-bdcb0c2dfbdf&stpe=default>
+ 
+<https://sli.bloomberg.com/click?s=1149114&li=21308870&m=11b724c487f61753eb1a7a4a5f3ef261&p=12012026090031&lctg=6689f0ec-2ca1-4687-9972-bdcb0c2dfbdf&stpe=default>
+Just as the AI trade appears to be attempting a comeback 
+<https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+, a reminder arose about the power — and risks — of artificial intelligence.
+
+Anthropic revealed on Monday that its Claude AI system found flaws in some 
+advanced encryption standards, while noting that none of the weaknesses 
+identified thus far pose an imminent threat to today’s computer systems. The 
+vulnerabilities Anthropic discovered apply toa branch of “post-quantum” 
+cryptography that’s meant to be resistant against attacks 
+<https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ by future quantum computing systems.
+
+The results don’t have immediate real-world consequences for security systems, 
+but the company emphasized they could pose issues in the future with some 
+methods in advanced cryptography. If those flaws can be found, they can be 
+fixed, presumably, but also exploited. Which backs up thecaution that’s come 
+from the top executives of Anthropic and OpenAI 
+<https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+, who revived calls for lawmakers and the industryto rein in AI 
+<https://www.bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ development. Listen to this podcast on Anthropic’s decision todelay the 
+release of a new AI model 
+<https://www.bloomberg.com/news/audio/2026-11-30/bloomberg-businessweek-daily-anthropic-delays-model-podcast?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+.
+
+
+Bloomberg Businessweek Daily
+
+Anthropic Delays Model
+ 
+<https://www.bloomberg.com/news/audio/2026-11-30/bloomberg-businessweek-daily-anthropic-delays-model-podcast?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+—Stephanie Phang 
+<https://www.bloomberg.com/authors/AEu_HIqQe4U/stephanie-phang?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+
+What You Need to Know Today
+
+Jensen Huang
+
+Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing
+
+Top intelligence lawmakers have many unanswered questions linked to Jensen 
+Huang’s relationship with a suspected Chinese intelligence asset — but won’t 
+get the chance to confront the Nvidia chief executive when he goes before 
+Congress this week. Representative Jim Himes, the top Democrat on the House 
+intelligence committee, said his Republican counterpart was at fault for a 
+surprise decision Monday to exclude committee members from a closed-door 
+hearing on Tuesday.
+Get the latest 
+<https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-to-avoid-intelligence-committee-scrutiny-in-hearing?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+In other tech scandals, Apple has identified at least 481 trade secrets that it
+alleges were stolen in a talent raid by OpenAI 
+<https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ — with the AI company’s hardware chief taking a key role in the alleged heist. 
+Apple is seeking to update the lawsuit it initially filed in July with new 
+details about what it says was a coordinated effort by the ChatGPT maker to 
+steal trade secrets about hardware and design through job candidates and hires 
+from the Cupertino, California-based tech giant.
+
+Singapore is getting a bit of love from the US government after finding itself 
+in the crosshairs of the Trump administration. Under Secretary of State for 
+Economic Affairs Jacob Helbergpraised Singapore’s cooperation with US export 
+controls 
+<https://www.bloomberg.com/news/articles/2026-12-01/us-impressed-with-singapore-s-export-control-cooperation?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+, weeks after Washington introduced new licensing requirements for exports of 
+advanced AI chips to Singapore, Malaysia, Thailand, Indonesia and Brazil, 
+citing a “higher-than-normal risk of diversion.”
+
+Helberg’s comments come days after Singapore Prime Minister Lawrence Wong said 
+hedoesn’t want his country to be used as a route for companies seeking to 
+circumvent 
+<https://www.bloomberg.com/news/articles/2026-11-24/singapore-won-t-be-conduit-to-skirt-us-chip-curbs-wong-says?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ US chip export controls, amid an investigation into locally based firm 
+Megaspeed International over its purchases of Nvidia chips. Singapore was also 
+among 14 trading partners targeted last week with proposed higher US tariffs 
+over alleged excess manufacturing capacity, prompting Wong to callWashington’s 
+claims “misguided and wrong.” 
+<https://www.bloomberg.com/news/articles/2026-11-30/singapore-pm-wong-vows-to-contest-misguided-us-tariff-claims?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+
+On the receiving end diplomatically was China 
+<https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+: The Trump administration warned American companies about a “significant 
+deterioration” in China’s business environment, a move that risks Chinese 
+retaliation after new US tariffs and tensions over Nvidia.
+
+Danantara’s Report Leaves Some Analysts Seeking More Details
+
+Indonesian state investment agency Danantara, a bellwether for broader global 
+investor sentiment toward the Southeast Asian country’s economic governance, 
+has left some analysts searching for more information about its balance sheet, 
+credit risks and investment performance. The agency, founded by President 
+Prabowo Subianto early last year to both manage Indonesia’s hundreds of state 
+companies and earn investment returns as part of efforts to boost growth, 
+reported consolidated net profit of 203.4 trillion rupiah ($11 billion) for the 
+nine months through December 2025. But some key information wasn’t available.
+Read the exclusive 
+<https://www.bloomberg.com/news/articles/2026-12-01/danantara-s-report-leaves-some-analysts-seeking-more-details?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+Meanwhile, the sovereign wealth fund has lost its chief investment officer. 
+Pandu Sjahrir has resigned after almost two years at Danantara and will focus 
+on his family. Pandu, 47, was appointed asone of the fund’s first executives 
+upon its founding in early 2025 
+<https://www.bloomberg.com/news/articles/2026-12-01/pandu-sjahrir-steps-down-as-cio-of-indonesia-s-danantara-fund?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ and had become one of its most visible employees internationally, regularly 
+meeting money managers and representing Danantara at gatherings from Washington 
+to Davos. Under his watch, Danantara linked up with sovereign wealth funds in 
+China and the Middle East, and made investments ranging from property around 
+Mecca to buying into the local bond and stock market.
+
+Vietnamese EV maker VinFast has acquired a manufacturing plant in Mexico from 
+Mercedes-Benz and Nissan Motor for about $370 million, as it seeks to expand 
+its footprint in Latin America. The deal willgive Vinfast a factory in 
+Aguascalientes with a capacity to make 200,000 vehicles annually 
+<https://www.bloomberg.com/news/articles/2026-11-30/vinfast-buys-mercedes-nissan-s-mexico-plant-for-370-million?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+, the company said. Buying the site marks another step in VinFast’s 
+international strategy as it seeks to build its electric-vehicle business 
+beyond Asia, though questions remain over whether the automaker can translate 
+its expansion ambitions into sustained sales and profitability amid intense 
+competition and limited brand recognition in key markets.
+
+North Korea
+
+Kim Jong Un Arrives in China on First State Visit at Xi’s Invite
+
+North Korean leader Kim Jong Un has arrived in Beijing for a state visit to 
+China at the invitation of President Xi Jinping, state media said, his second 
+trip to the neighboring country in just over a month.
+Read more 
+<https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+
+
+ 
+<https://sli.bloomberg.com/click?s=1099804&stpe=default&li=21308870&m=11b724c487f61753eb1a7a4a5f3ef261&p=12012026090031&lctg=6689f0ec-2ca1-4687-9972-bdcb0c2dfbdf>
+
+ 
+<https://sli.bloomberg.com/click?s=1099804&stpe=default&li=21308870&m=11b724c487f61753eb1a7a4a5f3ef261&p=12012026090031&lctg=6689f0ec-2ca1-4687-9972-bdcb0c2dfbdf>
+What You’ll Need to Know Tomorrow
+
+Bloomberg Opinion
+
+ChatGPT Turns Four With Warning Lights Flashing: John Authers
+ 
+<https://www.bloomberg.com/opinion/newsletters/2026-12-01/chatgpt-turns-four-with-warning-lights-flashing?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+Technology
+
+Singapore Courts AI Firms in Edge Over Rival Hong Kong
+ 
+<https://www.bloomberg.com/news/features/2026-11-30/singapore-ai-firms-anthropic-mistral-asia-expansion?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+Banking & Finance
+
+Barclays Weighs Hong Kong Wealth Return After Singapore Rebuild
+ 
+<https://www.bloomberg.com/news/articles/2026-12-01/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+Central Banks
+
+Top Economists See Bigger India Rate Hike on Growth, Inflation
+ 
+<https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+Markets
+
+Tata Group Shares Rally After Parent Tata Sons Approves Listing
+ 
+<https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+India
+
+Modi Pushes Ahead With Historic Expansion of India’s Parliament
+ 
+<https://www.bloomberg.com/news/articles/2026-12-01/modi-pushes-ahead-with-historic-expansion-of-india-s-parliament?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+Indonesia
+
+Prabowo’s Office Says Military Backs Him, Warns Against Treason
+ 
+<https://www.bloomberg.com/news/articles/2026-11-30/indonesia-s-prabowo-says-former-police-chief-wanted-to-kill-him?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+For Your Commute
+
+Economics
+
+Australia Suffering Worst Home Market Downturn Since 1980s
+
+A combination of federal tax changes by Prime Minister Anthony Albanese’s 
+government — designed to discourage housing as an investment — and five 
+interest rate hikes this year have deflated demand. That has also put buyers on 
+the sidelines as they expect further falls.
+Read more 
+<https://www.bloomberg.com/news/articles/2026-11-30/australia-suffering-worst-housing-market-downturn-since-1980s?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ 
+<http://bloomberg.com/games/think-twice?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+Trivia gets more interesting when the points keep multiplying. You could be 
+among the first to play Bloomberg’s new daily game Think Twice. Try it out and 
+tell us your thoughts while it’s still in beta.
+More from Bloomberg
+
+Enjoying Evening Briefing? Check out these newsletters:
+
+ * On Books 
+<https://www.bloomberg.com/account/newsletters/on-books?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+, from Bloomberg Weekend, for reviews and recommendations to expand your 
+thinking. Also:Weather Watch 
+<https://www.bloomberg.com/account/newsletters/weather-watch?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ to get an edge on the risks of the changing climate
+ * Next Japan 
+<https://www.bloomberg.com/account/newsletters/next-japan?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ for an inside view of the forces reshaping Japan, and what’s next for its 
+businesses, markets and consumers
+ * AI Today 
+<https://www.bloomberg.com/account/newsletters/ai-today?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ for a chronicle of the disruptions and threats of AI on businesses, workers, 
+governments and economies
+ * Money 
+<https://www.bloomberg.com/account/newsletters/money?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ for insights, ideas and tools for doing more with your money
+ * Markets Daily 
+<https://www.bloomberg.com/account/newsletters/markets-daily?utm_medium=email&utm_source=newsletter&utm_campaign=eveapac&cmpid=eveapac&utm_term=261201&utm_content=12048>
+ for what’s moving in stocks, bonds, FX and commodities, andMarkets Daily India 
+<https://www.bloomberg.com/account/newsletters/markets-daily-india?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ for key news before the trading day starts there
+ * Singapore Edition 
+<https://www.bloomberg.com/account/newsletters/singapore-edition?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+,India Edition 
+<https://www.bloomberg.com/account/newsletters/india-edition?utm_medium=email&utm_source=newsletter&utm_campaign=eveapac&cmpid=eveapac&utm_term=261201&utm_content=12048>
+ andHong Kong Edition 
+<https://www.bloomberg.com/account/newsletters/hong-kong-edition?utm_medium=email&utm_source=newsletter&utm_campaign=eveapac&cmpid=eveapac&utm_term=261201&utm_content=12048>
+ for insights into some of Asia’s most dynamic economies
+ * Next China 
+<https://www.bloomberg.com/account/newsletters/next-china?utm_medium=email&utm_source=newsletter&utm_campaign=eveapac&cmpid=eveapac&utm_term=261201&utm_content=12048>
+ for dispatches from within the world’s second-largest economy on where China 
+stands now — and where it’s going next
+ * Explore all newsletters at Bloomberg.com 
+<https://www.bloomberg.com/newsletters?utm_medium=email&utm_source=newsletter&utm_campaign=eveapac&cmpid=eveapac&utm_term=261201&utm_content=12048>
+We’re improving your newsletter experience and we’d love your feedback. If 
+something looks off, help us fine-tune your experience by reporting ithere 
+<https://bmedia.iad1.qualtrics.com/jfe/form/SV_dhba7RmVMUuC9WC?bconnectId=553B622185FB4C9AA45EEFB64E63EB64>
+.
+
+Follow Us
+
+ <https://bsky.app/profile/bloomberg.com> <https://x.com/business> 
+<https://www.instagram.com/bloombergbusiness/> 
+<https://www.linkedin.com/company/bloomberg-news/posts/> 
+<https://whatsapp.com/channel/0029Va2h58LDeONAZNBpcg09>
+
+
+You received this message because you are subscribed to Bloomberg’s Evening 
+Briefing Asia newsletter. If a friend forwarded you this message,sign up here 
+<https://www.bloomberg.com/account/newsletters/evening-asia?source=NLshare&cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+ to get it in your inbox.
+
+Unsubscribe 
+<https://www.bloomberg.com/account/newsletters/evening-asia?source=newsletter_unsub&email=brendan.berthold@gmail.com&hash=1d774bc140d06eeece482468117a82b8b83d7eab>
+Bloomberg.com 
+<https://www.bloomberg.com/?cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+Contact Us 
+<https://www.bloomberg.com/help/?s=newsletters&cmpid=eveapac&utm_campaign=eveapac&utm_medium=email&utm_source=newsletter&utm_term=261201&utm_content=12048>
+Bloomberg L.P.
+731 Lexington Avenue
+New York, NY 10022
+
+
+
+ <https://www.liveintent.com/powered-by>| 
+<https://www.liveintent.com/ad-choices> 
+<https://links.message.bloomberg.com/s/eh/YQPRslsXHmSDcpcdn62qfn7pMROfsy9bcocjaInzOhic-DxSZ5MCRcm3WgwqH9AZKYxjdyi3iyujtDvLCFAkq6MOipMCsiU9kMbcZSAuSsyOgJhwyhzAE-uT0AB0lDn_cxTzgr-GZwNGI9rFbDot-yswOnjCr09ysXHyGrJK25KnVZx2avW6ANV5_BYTQrmkE-hRJyEuPvNrD3g45m1svYAIwWrsvsFBfPiW8eh3yvakKBaorzhsfnTpktZxx-QKLT8Er0_RgT4lcPZiKdBB6QNx_O4putuVJlrOTLTRsGIziLS19lOYF-tgFejGQcBkgvZI--V2j8D960lqTHzzkxJb_eTnMUvt/rJrfKUQfdheoB0BVjn-AOwpQbMbqwrpf/27>
