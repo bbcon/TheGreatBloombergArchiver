@@ -1,0 +1,12 @@
+• US-Iran clashes in the Strait of Hormuz continued, with Brent crude easing 1.5% to $93.88 as traders booked profits; regional governments including Dubai and Abu Dhabi are accelerating infrastructure investment to insulate their economies from the conflict.
+• The IMF renewed its warning against "fiscal dominance," urging governments to undertake fiscal consolidation rather than pressuring central banks to hold rates below optimal levels.
+• Global shipping carbon tax negotiations at the IMO appear to be stalling, with US and Saudi opposition blocking agreement.
+
+**Energy and the Strait of Hormuz**
+Brent crude eased 1.5% to $93.88 as profit-taking followed two days of gains, though the underlying supply risk from US-Iran confrontations near the Strait of Hormuz remains unresolved. Gulf governments are responding not by retrenching but by accelerating long-term investment: Dubai is building a $35 billion airport with more than 100,000 workers currently on site, while Abu Dhabi is expanding its tourism infrastructure. Middle Eastern nations are also spending tens of billions on alternative supply routes and pipeline infrastructure to reduce dependence on the Strait, a structural shift that may gradually alter the geopolitical leverage associated with the chokepoint.
+
+**Monetary Policy and Fiscal Stress**
+The IMF's latest research explicitly warns that high debt levels in advanced economies risk pressuring central banks to hold rates below inflation-fighting optima — what it terms "fiscal dominance." IMF Managing Director Georgieva, speaking at Jackson Hole in August, stated there should be "no monetary policy cowboys riding to the fiscal rescue." The warning is directly relevant to Japan, the US, and large eurozone sovereigns, all of whom face elevated debt-service costs in a structurally higher rate environment. The G20 summit in Florida later this month will test whether interim trade deals with Canada and Mexico are achievable, with the US notably excluding IMF and World Bank leaders from the gathering.
+
+**Climate Diplomacy**
+The IMO's London meetings ended without agreement on a global carbon levy for shipping, as US and Saudi opposition forestalled progress. The impasse continues a pattern of climate diplomacy set

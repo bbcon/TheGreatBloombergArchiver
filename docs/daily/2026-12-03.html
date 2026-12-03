@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thursday, December 03, 2026 — The Macro Brief</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background: #f0f2f5;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+a { color: inherit; text-decoration: none; }
+
+/* ── Nav ── */
+.nav {
+  background: #040505;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  height: 56px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  gap: 8px;
+}
+.nav-logo {
+  font-size: 17px; font-weight: bold; color: #fff;
+  font-family: Georgia, serif;
+  background: #1a1a2e;
+  width: 32px; height: 32px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ── Region filter (left of nav, after logo) ── */
+.rgn-filter { display: flex; gap: 3px; margin-right: auto; }
+.rgn-btn {
+  font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: #666; padding: 5px 10px; border-radius: 4px;
+  background: none; border: 1px solid transparent; cursor: pointer;
+  transition: all 0.15s; font-family: inherit; white-space: nowrap;
+}
+.rgn-btn:hover { color: #bbb; border-color: #333; }
+.rgn-btn.active { color: #5597cb; border-color: #5597cb; }
+
+/* ── Page nav links (right of nav) ── */
+.nav-links { display: flex; gap: 4px; flex-shrink: 0; }
+.nav-link {
+  font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: #888; padding: 8px 14px; border-radius: 4px;
+  transition: color 0.15s;
+}
+.nav-link:hover { color: #ccc; }
+.nav-link.active { color: #5597cb; }
+
+/* ── Page shell ── */
+.page { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+
+/* ── Region section ── */
+.region { border-left: 3px solid; padding-left: 20px; margin-bottom: 32px; }
+.region:last-child { margin-bottom: 0; }
+.region-name {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 2px; margin-bottom: 12px;
+}
+
+/* ── Per-region bullet list ── */
+.region-bullets {
+  list-style: none;
+  margin: 0 0 16px 0;
+  padding: 10px 14px;
+  background: rgba(0,0,0,0.03);
+  border-radius: 3px;
+}
+.region-bullets li {
+  font-size: 13px; line-height: 1.65; color: #333;
+  padding: 3px 0 3px 18px;
+  position: relative;
+}
+.region-bullets li::before {
+  content: '•';
+  position: absolute; left: 0;
+  color: var(--bullet-color, #5597cb);
+  font-weight: bold;
+}
+
+.para-title {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 1.2px; margin-bottom: 4px; margin-top: 14px;
+}
+.para-title:first-of-type { margin-top: 0; }
+.para-body {
+  font-size: 15px; line-height: 1.8; color: #333; margin-bottom: 14px;
+}
+.para-body:last-child { margin-bottom: 0; }
+
+/* ── Accordion ── */
+.accordion { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.accordion-item {
+  background: #fff; border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  overflow: hidden; transition: box-shadow 0.2s;
+}
+.accordion-item:has(.accordion-trigger.open) {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+.accordion-trigger {
+  width: 100%; background: none; border: none; cursor: pointer;
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px 20px; text-align: left; transition: background 0.15s;
+}
+.accordion-trigger:hover { background: #fafbfc; }
+.accordion-trigger.open { background: #f5f8fd; }
+.accordion-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #5597cb; flex-shrink: 0;
+}
+.accordion-date { font-size: 14px; font-weight: 500; color: #1a1a1a; flex: 1; }
+.accordion-meta { font-size: 11px; color: #bbb; }
+.accordion-chevron {
+  font-size: 18px; color: #ccc; flex-shrink: 0;
+  transition: transform 0.2s ease, color 0.2s; line-height: 1;
+}
+.accordion-trigger.open .accordion-chevron { transform: rotate(90deg); color: #5597cb; }
+.accordion-body { display: none; border-top: 1px solid #f0f0f0; }
+.accordion-body.open { display: block; }
+.accordion-content { padding: 28px 40px 32px; }
+.accordion-content .region { margin-bottom: 24px; }
+.accordion-content .para-body { font-size: 14px; }
+.accordion-content .region-bullets li { font-size: 12px; }
+
+/* ── Archive page header ── */
+.page-title {
+  font-size: 26px; font-weight: 300; color: #111;
+  letter-spacing: -0.5px; margin-bottom: 6px;
+}
+.page-subtitle { font-size: 13px; color: #999; margin-bottom: 28px; }
+.empty-state {
+  color: #999; font-size: 14px; background: #fff; border-radius: 4px;
+  padding: 48px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+/* ── Landing page ── */
+.landing-hero {
+  background: #040505; padding: 36px 48px 32px;
+  border-radius: 4px 4px 0 0;
+}
+.landing-hero-label {
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+  color: #5597cb; font-weight: 600; margin-bottom: 8px;
+}
+.landing-hero-date { font-size: 24px; font-weight: 300; color: #fff; line-height: 1.2; }
+.landing-hero-regions { font-size: 11px; color: #555; margin-top: 6px; }
+.accent { height: 3px; background: linear-gradient(90deg, #5597cb 0%, #aac3e3 100%); }
+.landing-card {
+  background: #fff; border-radius: 0 0 4px 4px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1); margin-bottom: 32px; overflow: hidden;
+}
+.landing-card-body { padding: 32px 48px; }
+.archive-nav { display: flex; gap: 12px; flex-wrap: wrap; }
+.archive-nav-card {
+  flex: 1; min-width: 160px; background: #fff; border-radius: 4px;
+  padding: 20px 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: box-shadow 0.15s, transform 0.15s;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.archive-nav-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); transform: translateY(-1px); }
+.archive-nav-label {
+  font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+  color: #5597cb; font-weight: 600;
+}
+.archive-nav-title { font-size: 15px; font-weight: 500; color: #1a1a1a; }
+.archive-nav-count { font-size: 12px; color: #aaa; }
+
+/* ── Permalink brief pages ── */
+.card {
+  background: #fff; border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08); margin-bottom: 32px; overflow: hidden;
+}
+.brief-hdr { background: #040505; padding: 32px 48px 28px; border-radius: 4px 4px 0 0; }
+.brief-hdr-inner { display: flex; align-items: flex-start; gap: 16px; }
+.brief-logo {
+  font-size: 17px; font-weight: bold; color: #fff;
+  font-family: Georgia, serif; background: #1a1a2e;
+  width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.brief-hdr-text { flex: 1; }
+.brief-label {
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+  color: #5597cb; font-weight: 500; margin-bottom: 4px;
+}
+.brief-date { font-size: 22px; font-weight: 300; color: #fff; line-height: 1.2; }
+.card-body { padding: 36px 48px; }
+
+/* ── Back link ── */
+.back {
+  font-size: 11px; letter-spacing: 1px; text-transform: uppercase;
+  color: #888; display: inline-flex; align-items: center; gap: 6px;
+  margin-bottom: 24px; padding: 8px 0;
+}
+.back:hover { color: #5597cb; }
+
+@media (max-width: 700px) {
+  .nav { padding: 0 12px; }
+  .rgn-btn { padding: 4px 7px; letter-spacing: 0.8px; }
+  .nav-link { padding: 8px 8px; letter-spacing: 0.8px; }
+  .page { padding: 24px 16px 60px; }
+  .landing-hero { padding: 24px 20px; }
+  .landing-card-body, .card-body { padding: 24px 20px; }
+  .accordion-content { padding: 20px; }
+  .brief-hdr { padding: 24px 20px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="../index.html" class="nav-logo">M</a>
+  <div class="rgn-filter"><button class="rgn-btn active" data-filter="all" onclick="setRegion(this,'all')">All</button><button class="rgn-btn" data-filter="US" onclick="setRegion(this,'US')">US</button><button class="rgn-btn" data-filter="Asia" onclick="setRegion(this,'Asia')">Asia</button><button class="rgn-btn" data-filter="Europe" onclick="setRegion(this,'Europe')">Europe</button><button class="rgn-btn" data-filter="Global" onclick="setRegion(this,'Global')">Global</button></div>
+  <div class="nav-links"><a href="../index.html" class="nav-link">Latest</a><a href="#" class="nav-link active">Daily</a><a href="../weekly.html" class="nav-link">Weekly</a><a href="../monthly.html" class="nav-link">Monthly</a></div>
+</nav>
+<div class="page">
+<a class="back" href="../daily.html">‹ Daily archive</a>
+<div class="card">
+  <div class="brief-hdr">
+    <div class="brief-hdr-inner">
+      <div class="brief-logo">M</div>
+      <div class="brief-hdr-text">
+        <p class="brief-label">Daily Brief</p>
+        <p class="brief-date">Thursday, December 03, 2026</p>
+      </div>
+    </div>
+  </div>
+  <div class="accent"></div>
+  <div class="card-body">
+    <div class="region" style="border-color:#5597cb;" data-region="US">
+  <p class="region-name" style="color:#5597cb;">US</p>
+  <ul class="region-bullets" style="--bullet-color:#5597cb;"><li>November job cuts were the highest for any November since 2022, marking the first year-over-year increase in six months — a potential early signal of labor market softening ahead of Friday's payrolls report.</li><li>Bitcoin plunged more than 10% toward $53,000 on AI-related cryptographic vulnerability concerns, dragging crypto-linked equities sharply lower.</li><li>Nvidia CEO Jensen Huang faces public Senate testimony Thursday; his general counsel's prior testimony is said to have contradicted elements of Huang's own account.</li><li>US government shutdown talks intensified, with Congress eyeing a three-month interim funding deal as Democrats pressed for restrictions on Iran military action.</li></ul>
+<p class="para-title" style="color:#5597cb;">Labor Market</p>
+<p class="para-body">November job cuts announced by US employers reached their highest level for any November since 2022, representing the first year-over-year increase in six months. While a single month's layoff announcements do not constitute a trend, the data arrives ahead of Friday's nonfarm payrolls report and may signal emerging softness in a labor market that has remained the primary anchor of US economic resilience. Market participants will scrutinize Friday's print closely given the Federal Reserve's rate decision next week, where another hike appears increasingly priced in.</p>
+<p class="para-title" style="color:#5597cb;">Equity and Credit Markets</p>
+<p class="para-body">The S&P 500 rebound from November's low appears technically fragile. Technicians note narrow breadth — more index constituents declined than advanced this week — and elevated up-days on thin volume, which Ned Davis Research characterizes as a caveat to any bullish interpretation. The rebound has recovered roughly half the November drawdown, but key technology benchmarks have yet to clear long-term resistance. Crypto-linked equities fell sharply on AI cryptographic vulnerability concerns, while cybersecurity names surged, with Palo Alto Networks up 8.5% and Cloudflare gaining 11%. Excess liquidity — real money growth minus G10 economic growth — is approaching a threshold that has historically preceded recessions when accompanied by a Fed hiking cycle, warranting monitoring.</p>
+<p class="para-title" style="color:#5597cb;">Nvidia and Fiscal Policy</p>
+<p class="para-body">The Megaspeed chip-smuggling scandal continues to widen. Jensen Huang's public Senate testimony Thursday follows revelations that general counsel Tim Teter's closed-door account contradicted elements of Huang's prior testimony, raising governance concerns at the company. Separately, the Bipartisan American Affordability and Jobs Act cleared Congress and awaits the president's signature, potentially easing permitting for natural gas pipelines and renewable energy infrastructure. ---</p>
+</div>
+<div class="region" style="border-color:#e07b39;" data-region="Asia">
+  <p class="region-name" style="color:#e07b39;">Asia</p>
+  <ul class="region-bullets" style="--bullet-color:#e07b39;"><li>Japanese yen weakened past 160 per dollar, a multi-year pressure point, as intervention options appear increasingly constrained.</li><li>China's CSI 300 rebounded approximately 20% from its June low following "national team" intervention, though underlying consumption data from China Beige Book showed services sales faltering with every sector lagging year-over-year.</li><li>India's Reserve Bank is set for a second consecutive rate hike, with markets watching for a potential 50 basis point move.</li><li>South Korea's Kospi gained 3.2%, the strongest regional performer on the day.</li></ul>
+<p class="para-title" style="color:#e07b39;">China: Stimulus Hopes Versus Structural Weakness</p>
+<p class="para-body">China's national team of state-backed investment managers intervened to arrest a 20% equity market decline, sparking a material rebound. However, the macro backdrop remains subdued. China Beige Book data show both exports and new domestic orders slowing year-over-year, with domestic consumption — particularly services — lackluster across every tracked sector. The forthcoming Politburo meeting and Annual Central Economic Work Conference represent the near-term opportunity for a policy shift, though analysts at Sinology LLC and the Center for China Analysis caution against expecting meaningful fiscal stimulus, noting that household bank deposits have doubled since 2020 without translating into spending, and that confidence — not liquidity — is the binding constraint.</p>
+<p class="para-title" style="color:#e07b39;">Japan and the Yen</p>
+<p class="para-body">The yen's slide past 160 per dollar places Japanese authorities in a difficult position. Unlike previous episodes of yen weakness, speculative short positioning has already been pared, reducing the effectiveness of intervention. Foreign exchange reserves have also diminished. Markets now focus on whether the Bank of Japan's anticipated December rate hike will provide durable support, and on talks between Japan's finance minister and US Treasury Secretary Scott Bessent, which may set an implicit tolerance threshold for further depreciation.</p>
+<p class="para-title" style="color:#e07b39;">India</p>
+<p class="para-body">Prime Minister Modi's parliamentary redistricting bill passed, representing one of the country's largest political overhauls in decades. Critics argue the redrawing of electoral maps could entrench the ruling party's advantage. Separately, the RBI is set to raise rates for a second consecutive meeting, with the possibility of a 50 basis point move, as a senior government adviser characterized rising inflation as a "silent killer" threatening household purchasing power. ---</p>
+</div>
+<div class="region" style="border-color:#4a9e6b;" data-region="Europe">
+  <p class="region-name" style="color:#4a9e6b;">Europe</p>
+  <ul class="region-bullets" style="--bullet-color:#4a9e6b;"><li>French OAT-Bund spreads narrowed meaningfully, with perceived sovereign risk easing despite confirmation that the political deadlock is weighing on the French economy.</li><li>Two ECB officials backed a December rate hike but stopped short of committing to the 2027 path.</li><li>The EU carbon market reform advanced after five parliamentary groups reached a joint amendment agreement ahead of a committee vote next week.</li></ul>
+<p class="para-title" style="color:#4a9e6b;">France: Political Risk Receding, For Now</p>
+<p class="para-body">French sovereign spreads widened sharply into early October alongside the global Treasury selloff, reflecting deep investor concern about fiscal drift and a presidential race dominated by populist candidates. The spread has since narrowed as markets reassess the composition of the likely April runoff. Polls suggesting that Cannes mayor David Lisnard — a market-friendly, Milei-inspired libertarian — could displace Jean-Luc Mélenchon in the first round have reduced the perceived probability of a worst-case debt-repudiation scenario. Marine Le Pen retains a commanding lead, but the prospect of a more moderate runoff opponent has curbed the urgency of short positions in French debt. The underlying fiscal and political risks remain elevated; the relief may prove temporary if the election outcome disappoints.</p>
+<p class="para-title" style="color:#4a9e6b;">ECB Policy</p>
+<p class="para-body">Two ECB policymakers endorsed a December rate hike, reinforcing market expectations for another tightening move, while declining to pre-commit to the 2027 trajectory. This posture reflects the institution's data-dependent framework amid persistent inflation and rising fiscal stress across member states. The incoming ECB president also commented that the institution's response to the energy supply shock from the Iran conflict has been appropriate.</p>
+<p class="para-title" style="color:#4a9e6b;">UK Consumption</p>
+<p class="para-body">McKinsey analysis finds the UK is the only G7 economy where consumption has not recovered to pre-Covid levels. The average Briton now pays £1,614 more annually in tax on income and wealth than in 2019, leaving households only £122 per person better off than before the pandemic. Households deposited £9.4 billion into bank accounts in the run-up to October's budget, the largest inflows in nearly two years, suggesting precautionary saving rather than confidence-driven consumption. ---</p>
+</div>
+<div class="region" style="border-color:#c0392b;" data-region="LatAm">
+  <p class="region-name" style="color:#c0392b;">LatAm</p>
+  <ul class="region-bullets" style="--bullet-color:#c0392b;"><li>Argentine President Javier Milei's approval rating rebounded above 40% in November for the first time in nine months, following three legislative victories.</li><li>BHP and Lundin Mining approved an $8.7 billion copper and gold mine in Argentina's Vicuña district.</li><li>Colombia's government is seeking payroll spending cuts and tax increases on companies and middle-class workers to avert a fiscal crisis.</li><li>Brazil's grid management challenges prompted two battery storage auctions this week targeting at least 2 gigawatts of capacity from 2028, though analysts say that falls significantly short of what is needed.</li></ul>
+<p class="para-title" style="color:#c0392b;">Argentina</p>
+<p class="para-body">Milei's political standing has partially recovered ahead of October's presidential election, where the threshold for a first-round victory is 40% support with a ten-point lead over the nearest rival. The legislative victories that drove the approval rebound indicate the administration retains sufficient congressional support to advance its economic reform agenda. The BHP-Lundin copper mine approval — a capital commitment of $8.7 billion — represents a significant vote of confidence in Argentina's investment climate under Milei's administration, though execution risk over a multi-year construction timeline remains.</p>
+<p class="para-title" style="color:#c0392b;">Colombia</p>
+<p class="para-body">Colombia's fiscal position has deteriorated to the point where the government is pursuing both expenditure reductions and tax increases simultaneously, a politically difficult combination. The proposed measures target payroll costs and would raise levies on corporates and middle-income earners. How much fiscal consolidation can be achieved without triggering a growth slowdown remains uncertain, and the currency and sovereign credit markets will likely remain sensitive to the pace of adjustment.</p>
+<p class="para-title" style="color:#c0392b;">Brazil Energy</p>
+<p class="para-body">Brazil's faster-than-expected wind and solar buildout has outpaced grid absorption capacity, forcing renewable curtailment that squeezes project economics. The two battery storage auctions scheduled this week are a constructive step, but industry executives characterize the 2 gigawatt target as a fraction of what is required. Additional auctions are expected in subsequent years, though the structural mismatch between generation capacity and storage infrastructure may persist through the decade. ---</p>
+</div>
+<div class="region" style="border-color:#8b5cf6;" data-region="Global">
+  <p class="region-name" style="color:#8b5cf6;">Global</p>
+  <ul class="region-bullets" style="--bullet-color:#8b5cf6;"><li>US-Iran clashes in the Strait of Hormuz continued, with Brent crude easing 1.5% to $93.88 as traders booked profits; regional governments including Dubai and Abu Dhabi are accelerating infrastructure investment to insulate their economies from the conflict.</li><li>The IMF renewed its warning against "fiscal dominance," urging governments to undertake fiscal consolidation rather than pressuring central banks to hold rates below optimal levels.</li><li>Global shipping carbon tax negotiations at the IMO appear to be stalling, with US and Saudi opposition blocking agreement.</li></ul>
+<p class="para-title" style="color:#8b5cf6;">Energy and the Strait of Hormuz</p>
+<p class="para-body">Brent crude eased 1.5% to $93.88 as profit-taking followed two days of gains, though the underlying supply risk from US-Iran confrontations near the Strait of Hormuz remains unresolved. Gulf governments are responding not by retrenching but by accelerating long-term investment: Dubai is building a $35 billion airport with more than 100,000 workers currently on site, while Abu Dhabi is expanding its tourism infrastructure. Middle Eastern nations are also spending tens of billions on alternative supply routes and pipeline infrastructure to reduce dependence on the Strait, a structural shift that may gradually alter the geopolitical leverage associated with the chokepoint.</p>
+<p class="para-title" style="color:#8b5cf6;">Monetary Policy and Fiscal Stress</p>
+<p class="para-body">The IMF's latest research explicitly warns that high debt levels in advanced economies risk pressuring central banks to hold rates below inflation-fighting optima — what it terms "fiscal dominance." IMF Managing Director Georgieva, speaking at Jackson Hole in August, stated there should be "no monetary policy cowboys riding to the fiscal rescue." The warning is directly relevant to Japan, the US, and large eurozone sovereigns, all of whom face elevated debt-service costs in a structurally higher rate environment. The G20 summit in Florida later this month will test whether interim trade deals with Canada and Mexico are achievable, with the US notably excluding IMF and World Bank leaders from the gathering.</p>
+<p class="para-title" style="color:#8b5cf6;">Climate Diplomacy</p>
+<p class="para-body">The IMO's London meetings ended without agreement on a global carbon levy for shipping, as US and Saudi opposition forestalled progress. The impasse continues a pattern of climate diplomacy set</p>
+</div>
+  </div>
+</div>
+</div>
+<script>
+function toggleAccordion(btn) {
+  var body = btn.nextElementSibling;
+  var isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  btn.classList.toggle('open', !isOpen);
+}
+
+function setRegion(btn, region) {
+  document.querySelectorAll('.rgn-btn').forEach(function(b) { b.classList.remove('active'); });
+  btn.classList.add('active');
+  document.querySelectorAll('[data-region]').forEach(function(el) {
+    el.style.display = (region === 'all' || el.dataset.region === region) ? '' : 'none';
+  });
+  try {
+    history.replaceState(null, '', region === 'all' ? location.pathname : '#' + region);
+  } catch(e) {}
+}
+
+(function() {
+  var h = location.hash.replace('#', '');
+  if (['US', 'Asia', 'Europe', 'Global'].indexOf(h) !== -1) {
+    var btn = document.querySelector('[data-filter="' + h + '"]');
+    if (btn) setRegion(btn, h);
+  }
+})();
+</script>
+</body>
+</html>

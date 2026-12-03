@@ -1,0 +1,270 @@
+Subject: Widening scrutiny
+Date: Thu, 03 Dec 2026 07:41:09 +0000
+
+Nvidia Scrutiny Mounts Ahead of Jensen Huang’s Public Testimony
+Bloomberg Morning Briefing Europe ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌
+Read in browser 
+<https://www.bloomberg.com/news/newsletters/2026-12-03/jensen-huang-and-nvidia-s-top-lawyer-face-fresh-scrutiny?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ 
+<https://www.bloomberg.com/europe?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+
+ 
+<https://sli.bloomberg.com/click?s=1149094&li=21349827&m=11b724c487f61753eb1a7a4a5f3ef261&p=12032026074108&lctg=6689f0ec-2ca1-4687-9972-bdcb0c2dfbdf&stpe=default>
+ 
+<https://sli.bloomberg.com/click?s=1149094&li=21349827&m=11b724c487f61753eb1a7a4a5f3ef261&p=12032026074108&lctg=6689f0ec-2ca1-4687-9972-bdcb0c2dfbdf&stpe=default>
+Good morning. The latest US House hearing on Nvidia appears to reveal cracks 
+between Jensen Huang and his company’s top lawyer. Europe’s housing crisis is 
+fueling political frustration among young people. And an AI chatbot helped 
+steal code from a Danish startup and then turned in its accomplice.Listen to 
+the day’s top stories <https://link.podtrac.com/1c953xf5>.
+
+— Xue Lin Ho
+
+Market Snapshot
+S&P 500 futures 
+<https://www.bloomberg.com/quote/ES1:IND?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+7,398.00-0.2%
+NVIDIA Corp 
+<https://www.bloomberg.com/quote/NVDA:US?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+$151.72-3.0%
+Nasdaq 100 futures 
+<https://www.bloomberg.com/quote/NQ1:IND?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+27,455.75+0.1%
+Market data as of 02:38 AM ET. Data is subject to provider delays.Your 
+watchlist 
+<https://www.bloomberg.com/markets/watchlist?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Nvidia faces fresh scrutiny ahead of Jensen Huang’s public Senate testimony. 
+The CEO said he wants to investigate whether customerMegaspeed diverted 
+restricted chips 
+<https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ to China, a notable shift from his earlier insistence that there was no 
+evidence of wrongdoing. The remarks come after Nvidia’s top lawyerTim Teter 
+contradicted parts 
+<https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ of Huang’s testimony andexpressed concerns about his return 
+<https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ as chief executive, according to US lawmakers. Teter also told legislators 
+that Alice Huang, a former Megaspeed executive suspected of being a Chinese spy 
+who had an affair with the Nvidia chief, hadasked for a job 
+<https://www.bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ at the company.
+
+The fallout from the Megaspeed chip-smuggling controversy is widening. 
+Singapore-based data center operator DayOne isterminating contracts with the 
+company’s 
+<https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ Malaysian unit, according to people familiar with the matter. The move follows 
+US restrictions on Megaspeed and comes as DayOne’s plans for a 
+multibillion-dollar US IPO remain on hold.
+
+Finance
+
+UBS Faces Fresh Scrutiny Over US Bank Charter After Fine
+
+UBS Group AG faces fresh scrutiny after a prominent US senator urged the 
+Treasury Secretary to investigate how the Swiss bank was awarded a US bank 
+charter just months before UBS’s brokerage arm was fined $125 million for 
+breaking anti-money laundering rules.
+Read more 
+<https://www.bloomberg.com/news/articles/2026-12-02/ubs-faces-fresh-scrutiny-over-us-bank-charter-after-fincen-fine?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Europe’s housing crisis is becoming a political flashpoint. In Spain, where 
+more than 80% of people between 16 and 29 
+<https://www.bloomberg.com/news/articles/2026-12-03/housing-may-be-europe-s-most-dangerous-political-fault-line?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ still live in their parents’ home, housing affordability helped fuel the 
+backlash against Pedro Sánchez. The latest Stephanomics podcast explores how 
+soaring housing costs are driving voter frustration across the continent.
+
+Stocks are regaining ground as investors return to the AI trade 
+<https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ following a brief setback. US futures and Asian equities advanced, led by tech 
+shares, though doubts about the returns on heavy AI spending persist. Attention 
+now turns to Friday’s US jobs report ahead of the Federal Reserve’s 
+interest-rate decision next week. Check out ourMarkets Today live blog 
+<https://www.bloomberg.com/latest/uk-markets-today?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ for all the latest news and analysis relevant to UK assets.
+
+Russia must be held accountable for its actions in Ukraine, EU foreign policy 
+chief Kaja Kallas said, warning that failing to do so could embolden future 
+aggressors. In aBloomberg interview 
+<https://www.bloomberg.com/news/videos/2026-12-03/eu-s-top-diplomat-on-standing-up-to-russia-video?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+, she also left open thepossibility of Ukraine ceding territory 
+<https://www.bloomberg.com/news/articles/2026-12-03/russian-accountability-is-key-to-peace-in-europe-says-kallas?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ as part of a negotiated peace deal, while stressing that the decision rests 
+with Kyiv.
+
+MORE: Find out what’s ahead for global markets in 2027 at Bloomberg Invest 
+Tokyo. Follow the live bloghere 
+<https://www.bloomberg.com/news/live-blog/2026-12-03/bloomberg-invest-tokyo?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+.
+ 
+<https://www.bloomberg.com/sessions/2026-12-02/live-q-amp-a-the-controversy-over-modi-s-historic-parliament-expansion?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+India’s Prime Minister Narendra Modi has pushed through one of the country’s 
+biggest political overhauls in decades. On paper, the case is a straightforward 
+one of boosting representation to take account of the country’s growing 
+population. But critics say there’s the risk that Modi’s party could now redraw 
+the electoral map to their advantage. Bloomberg’s journalists answer your 
+questions in a Live Q&A on December 3 at 8:30 a.m. IST / 11 a.m. HKT.
+More Top Stories
+
+How Xi Gave Kim Jong Un the Same Red Carpet Treatment as Trump
+ 
+<https://www.bloomberg.com/news/features/2026-12-03/how-xi-gave-kim-jong-un-the-same-red-carpet-treatment-as-trump?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Steak Dinners, But No Scoops: What It Was Like to Cover Buffett
+ 
+<https://www.bloomberg.com/news/articles/2026-12-03/steak-dinners-but-no-scoops-what-it-was-like-to-cover-buffett?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ 
+<https://sli.bloomberg.com/click?s=1099784&stpe=default&li=21349827&m=11b724c487f61753eb1a7a4a5f3ef261&p=12032026074108&lctg=6689f0ec-2ca1-4687-9972-bdcb0c2dfbdf>
+
+ 
+<https://sli.bloomberg.com/click?s=1099784&stpe=default&li=21349827&m=11b724c487f61753eb1a7a4a5f3ef261&p=12032026074108&lctg=6689f0ec-2ca1-4687-9972-bdcb0c2dfbdf>
+Deep Dive: Poland’s Ukrainian Dilemma
+ 
+<https://www.bloomberg.com/news/articles/2026-12-03/poland-s-strained-ukraine-relations-steer-vital-workers-away?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Yarovyi at his Dobro&Dobro Cafe in Warsaw.Photographer: Damian Lemanski for 
+Bloomberg Businessweek
+Ukrainians who helped power Poland’s economic boom are increasingly 
+considering leaving as relations between the two countries sour. Once welcomed 
+after Russia’s invasion, refugeesnow face growing hostility 
+<https://www.bloomberg.com/news/articles/2026-12-03/poland-s-strained-ukraine-relations-steer-vital-workers-away?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+, threatening a workforce that has become vital to Poland’s economy.
+
+ * Economic lifeline: Ukrainians make up nearly 5% of Poland’s workforce, 
+filling jobs in manufacturing, construction and services. Refugees contributed 
+almost 3% of GDP in 2024, while their tax payments far exceeded the child 
+benefits they received.
+ * Growing hostility: Reports of hate crimes against Ukrainians jumped by a 
+third in the first half of 2026, while the number of refugees with temporary 
+protected status has fallen 15% over the past year. Historical disputes and 
+nationalist rhetoric ahead of next year’s elections have deepened tensions.
+ * Looking elsewhere: Ukrainian workers with more employment options are 
+increasingly choosing other European countries. With one of the EU’s lowest 
+fertility rates and unemployment at just 3.4%, Poland risks losing workers its 
+economy badly needs.
+The Big Take
+
+Gulf’s Vast Wartime Spending Spans Theme Parks, Airports and Pipelines
+
+A $35 billion airport in Dubai, Abu Dhabi’s Harry Potter theme park and 
+infrastructure projects show how governments are investing rather than 
+retrenching to shield their economies from war.
+Read more 
+<https://www.bloomberg.com/news/features/2026-12-02/uae-saudi-arabia-invest-billions-in-mega-projects-despite-iran-war-risks?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Opinion
+
+Britain’s homebuilders face a darkening outlook as rising costs and weak buyer 
+demandthreaten an extraordinary collapse 
+<https://www.bloomberg.com/opinion/articles/2026-12-03/uk-homebuilders-berkeley-vistry-point-to-a-market-in-crisis?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ in housing supply, Matthew Brooker writes. Labour’s reliance on private 
+developers to deliver its housing targets has left it hostage to the market, 
+making faster funding and regulatory relief increasingly urgent.
+
+More Opinions
+
+John Authers
+
+France Is Escaping Crisis — at Least This Year
+ 
+<https://www.bloomberg.com/opinion/newsletters/2026-12-03/france-is-escaping-crisis-at-least-this-year?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+The Editorial Board
+
+Europe’s Space Ambitions Shouldn’t Rely on Protectionism
+ 
+<https://www.bloomberg.com/opinion/articles/2026-12-03/europe-s-space-ambitions-shouldn-t-depend-on-protectionism?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Shuli Ren
+
+Even Situational Awareness Goes Bearish on Nvidia
+ 
+<https://www.bloomberg.com/opinion/articles/2026-12-02/even-situational-awareness-goes-bearish-on-nvidia?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Test Your Knowledge
+
+
+
+Today's clue is:
+European degree?
+
+Alphadots|Bloomberg Games
+Play 
+<https://www.bloomberg.com/games/alphadots/archive/2026-12-03?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Trivia gets more interesting when the points keep multiplying. You could be 
+among the first to play Bloomberg’s new daily gameThink Twice. Try it out 
+<http://bloomberg.com/games/think-twice?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ and tell us your thoughts while it’s still in beta.
+ 
+<http://bloomberg.com/games/think-twice?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Before You Go
+ 
+<https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Illustration: Elizabeth Galian
+Danish startup Float Technologies’ tech chief, Bjarne Christiansen, used 
+Anthropic’s Claude tosecretly copy proprietary software 
+<https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ into his personal accounts, then tried to erase the evidence. The scheme came 
+to light after he was fired, when his former colleagues used the same chatbot 
+to uncover what he’d done.
+
+A Couple More
+
+AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown
+ 
+<https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks
+ 
+<https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+More From Bloomberg
+
+Enjoying Morning Briefing? Check out these newsletters:
+
+ * Money 
+<https://www.bloomberg.com/account/newsletters/money?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ for insights, ideas and tools for doing more with your money
+ * Markets Daily 
+<https://www.bloomberg.com/account/newsletters/markets-daily?utm_medium=email&utm_source=newsletter&utm_campaign=morningemea&cmpid=120326_morningemea&utm_term=261203&utm_content=12172>
+ for what’s moving in stocks, bonds, FX and commodities
+ * Markets Daily UK 
+<https://www.bloomberg.com/account/newsletters/markets-daily-uk?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ for what’s driving UK markets before the trading day starts
+ * Balance of Power 
+<https://www.bloomberg.com/account/newsletters/politics?utm_medium=email&utm_source=newsletter&utm_campaign=morningemea&cmpid=120326_morningemea&utm_term=261203&utm_content=12172>
+ for the latest political news and analysis from around the globe
+ * The Readout 
+<https://www.bloomberg.com/account/newsletters/readout?utm_medium=email&utm_source=newsletter&utm_campaign=morningemea&cmpid=120326_morningemea&utm_term=261203&utm_content=12172>
+ for essential UK insights on the stories that matter
+Explore all newsletters at Bloomberg.com 
+<https://www.bloomberg.com/newsletters?utm_medium=email&utm_source=newsletter&utm_campaign=morningemea&cmpid=120326_morningemea&utm_term=261203&utm_content=12172>
+.
+
+We’re improving your newsletter experience and we’d love your feedback. If 
+something looks off, help us fine-tune your experience by reporting ithere 
+<https://bmedia.iad1.qualtrics.com/jfe/form/SV_dhba7RmVMUuC9WC?bconnectId=553B622185FB4C9AA45EEFB64E63EB64>
+.
+
+Follow Us
+
+ <https://www.instagram.com/bloombergbusiness/> <https://x.com/business> 
+<https://www.linkedin.com/company/bloomberg-news/posts/> 
+<https://bsky.app/profile/bloomberg.com> 
+<https://whatsapp.com/channel/0029Va2h58LDeONAZNBpcg09>
+You received this message because you are subscribed to Bloomberg’s Morning 
+Briefing Europe newsletter. If a friend forwarded you this message,sign up here 
+<https://www.bloomberg.com/account/newsletters/morning-europe?source=NLshare&cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+ to get it in your inbox.
+
+Unsubscribe 
+<https://www.bloomberg.com/account/newsletters/morning-europe?source=newsletter_unsub&email=brendan.berthold@gmail.com&hash=1d774bc140d06eeece482468117a82b8b83d7eab>
+Bloomberg.com 
+<https://www.bloomberg.com/?cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Contact Us 
+<https://www.bloomberg.com/help/?s=newsletters&cmpid=120326_morningemea&utm_campaign=morningemea&utm_medium=email&utm_source=newsletter&utm_term=261203&utm_content=12172>
+Bloomberg L.P.
+731 Lexington Avenue
+New York, NY 10022
+
+ <https://www.liveintent.com/powered-by>| 
+<https://www.liveintent.com/ad-choices> 
+<https://links.message.bloomberg.com/s/eh/FzXkhem_Ep2DabnWRZ6GM8XZ5mIxqmaFtbOQwH-eH-_DsXYvLbHdbQ5UKtcEAvP5_QydBnp9DmbLiQkvhsRW9ZKVzLy741cdGo6Ue2W-vqSqCqW-5fX9humEnkpgbwAo3oVu7fFDaKNokL8Y0Y52v4Erg8N9zxXrM705gMWyu-grV8P7MNHwCCdCpk66ckUN9XJf47mujPsxsN2fzFTTyouoCxq_NCfGsvpNj7zpnzZrgk2KBFYNl8svgOsdQ0zT9GHsn4ZEfOhhKR3g5GBlamkAwKUEFO5Da5Vkmtfjx-mrC01S-tqpluIZZJx5SFVA54KM2WC35lCR-mO4e5I-_f3SAlprfLbx/8fZ23BbAS9bQ-yHuvPPziEr03Z9YCU4z/27>
